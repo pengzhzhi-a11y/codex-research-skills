@@ -1,0 +1,7 @@
+interface:
+  display_name: "Academic Group Meeting"
+  short_description: "Create presentations with the Academic Group Meeting template"
+  icon_large: "./assets/preview.png"
+  default_prompt: "Use $artifact-template-academic-group-meeting to create a presentation with this template."
+policy:
+  allow_implicit_invocation: true

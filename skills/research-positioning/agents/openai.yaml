@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研论文定位"
+  short_description: "将《定位》原则迁移到科研论文，诊断核心贡献、证据边界与写作策略"
+  default_prompt: "请使用 $research-positioning 分析这篇论文的定位，提出有证据支持的核心贡献表述、定位策略和具体修改建议。"
