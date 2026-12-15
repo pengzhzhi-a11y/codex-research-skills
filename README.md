@@ -21,7 +21,7 @@
 
 把仓库地址和目标路径交给 `$skill-installer`。例如：
 
-这是私有仓库；使用者需要先被添加为仓库协作者，并在本机配置可访问该仓库的 GitHub 凭据。
+这是公开仓库，使用者无需成为仓库协作者即可下载安装。
 
 ```text
 请用 $skill-installer 从 https://github.com/pengzhzhi-a11y/codex-research-skills 安装 skills/english-writing 和 skills/research-positioning。
@@ -53,4 +53,4 @@
 3. 提交修改并推送到仓库。
 4. 其他使用者拉取最新提交后运行 `install.ps1 -Update`。
 
-本仓库默认作为私有协作仓库使用。公开发布前应逐项确认第三方来源、模板资产和许可证。
+提交新增内容前应逐项确认第三方来源、模板资产和许可证，不要加入无权公开分发的原始书籍、论文或其他材料。
