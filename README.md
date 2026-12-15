@@ -21,6 +21,8 @@
 
 把仓库地址和目标路径交给 `$skill-installer`。例如：
 
+这是私有仓库；使用者需要先被添加为仓库协作者，并在本机配置可访问该仓库的 GitHub 凭据。
+
 ```text
 请用 $skill-installer 从 https://github.com/pengzhzhi-a11y/codex-research-skills 安装 skills/english-writing 和 skills/research-positioning。
 ```
